@@ -1,0 +1,9 @@
+{
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "SILA-86hezi-dev",
+            "sdkconfig_append": []
+        }
+    ]
+}

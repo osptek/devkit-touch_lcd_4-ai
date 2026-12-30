@@ -1,0 +1,11 @@
+id: devkit-touch_lcd_4-ai
+category: devkits
+
+title: ESP32-S3-Touch-LCD-4-AI
+summary: 4-inch 480×480 ESP32-S3 RGB touch panel with dual microphones, ES7210 audio capture and ES8311 codec.
+
+specs:
+  mcu: ESP32-S3-WROOM-1U-N16R8
+  flash: 16 MB
+  psram: 8 MB
+  display: 4-inch RGB 480×480
